@@ -5,7 +5,7 @@ import {
   getTaskById,
   updateTask,
   deleteTask,
-  toggleTaskComplete,
+  
 } from "../controller/task.controller.js";
 
 
@@ -17,7 +17,6 @@ router.route("/").get(getTasks);
 router.route("/:id").get(getTaskById)
 router.route("/:id").put(updateTask);
 router.route("/:id").delete(deleteTask);
-router.route("/:id/toggle").post(toggleTaskComplete);
 
 
 export default router   
