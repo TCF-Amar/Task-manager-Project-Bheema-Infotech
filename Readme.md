@@ -45,29 +45,11 @@ Users can create categories, add tasks, edit tasks, delete tasks, search tasks, 
 - Dotenv
 
 ---
-
-# 📁 Project Structure
-
-project/  
-├── backend/  
-│ ├── controllers/  
-│ ├── models/  
-│ ├── routes/  
-│ ├── config/  
-│ ├── server.js  
-│ └── package.json  
-
-
-│── frontend/  
-├── src/  
-│ ├── api/   
-│ ├── store/  
-│ ├── components/  
-│ ├── pages/  
-│ ├── App.jsx  
-│ └── main.jsx    
-├── index.css  
-└── package.json
+```
+# .env
+PORT = 8000
+MONGO_URL = mongodb://localhost:27017/<DataBase>
+```
 
 
 ---
@@ -90,7 +72,6 @@ npm install
 npm run dev
 ```
 
-<!-- table start-->
 ```
 | Category Routes
 | Method	| Endpoint      	| Description
@@ -100,9 +81,7 @@ npm run dev
 | PUT	    | /categories/:id	| Update category
 | DELETE	| /categories/:id	| Delete category
 ```
-<!-- table end-->
 
-<!-- table start-->
 ```
 | Task Routes
 | Method	| Endpoint               | Description
@@ -112,7 +91,6 @@ npm run dev
 | PUT	    | /tasks/:id	         | Update task
 | DELETE	| /tasks/:id	         | Delete task
 ```
-<!-- table end-->
 
 
 ### API Base URL
