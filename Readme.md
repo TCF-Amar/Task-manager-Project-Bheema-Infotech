@@ -35,7 +35,7 @@ Users can create categories, add tasks, edit tasks, delete tasks, search tasks, 
 - React (Vite)
 - Tailwind CSS
 - Zustand
-- Fetch API
+- Axios
 
 ### **Backend**
 - Node.js
@@ -48,7 +48,7 @@ Users can create categories, add tasks, edit tasks, delete tasks, search tasks, 
 ```
 # .env
 PORT = 8000
-MONGO_URL = mongodb://localhost:27017/<DataBase>
+MONGODB_URI = mongodb://localhost:27017/<DatabaseName>
 ```
 
 
@@ -59,7 +59,7 @@ MONGO_URL = mongodb://localhost:27017/<DataBase>
 ## 🔹Clone Repository
 ```bash
 git clone https://github.com/TCF-Amar/Task-manager-Project-Bheema-Infotech.git
-cd project
+cd Task-manager-Project-Bheema-Infotech
 ```
 
 ### Backend Setup
@@ -72,25 +72,21 @@ npm install
 npm run dev
 ```
 
-```
-| Category Routes
-| Method	| Endpoint      	| Description
-| POST	    | /categories	    | Create category
-| GET	    | /categories	    | Get all categories
-| GET	    | /categories/:id	| Get category
-| PUT	    | /categories/:id	| Update category
-| DELETE	| /categories/:id	| Delete category
-```
+### Category Routes
+Base: `/api/v1/categories`
+- POST `/` – Create category
+- GET `/` – Get all categories
+- GET `/:id` – Get category
+- PUT `/:id` – Update category
+- DELETE `/:id` – Delete category
 
-```
-| Task Routes
-| Method	| Endpoint               | Description
-| POST	    | /tasks	             | Create task
-| GET	    | /tasks	             | Get all tasks
-| GET	    | /tasks/:id	         | Get task
-| PUT	    | /tasks/:id	         | Update task
-| DELETE	| /tasks/:id	         | Delete task
-```
+### Task Routes
+Base: `/api/v1/tasks`
+- POST `/` – Create task
+- GET `/` – Get all tasks
+- GET `/:id` – Get task
+- PUT `/:id` – Update task
+- DELETE `/:id` – Delete task
 
 
 ### API Base URL
@@ -107,6 +103,9 @@ npm install
 npm run dev
 ```
 
+---
 
-
+## Additional Docs
+- Backend details: `backend/README.md`
+- Frontend details: `frontend/README.md`
 
